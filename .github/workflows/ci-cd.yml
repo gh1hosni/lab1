@@ -6,7 +6,6 @@ on:
 
 env:
   SOLUTION: PartsUnlimited-aspnet45/PartsUnlimited.sln
-  IMAGE: ${{ secrets.DOCKER_USERNAME }}/partsunlimited
 
 jobs:
   test:
@@ -33,6 +32,8 @@ jobs:
   build:
     needs: test
     runs-on: windows-latest
+    env:
+      IMAGE: ${{ secrets.DOCKER_USERNAME }}/partsunlimited
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -69,6 +70,8 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    env:
+      IMAGE: ${{ secrets.DOCKER_USERNAME }}/partsunlimited
     steps:
       - name: Log in to Azure
         uses: azure/login@v2
