@@ -18,4 +18,4 @@ namespace PartsUnlimited.Models
 
         public virtual Product Product { get; set; }
     }
-}
+}// Lab1 comment
