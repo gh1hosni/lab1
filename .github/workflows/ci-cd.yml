@@ -2,7 +2,7 @@ name: CI/CD Pipeline
 
 on:
   push:
-    branches: [master, main]
+    branches: [master, main, lab3-pipeline]  # TEMP: lab3-pipeline for testing, remove before merge
 
 env:
   SOLUTION: PartsUnlimited-aspnet45/PartsUnlimited.sln
