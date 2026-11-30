@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.ComponentModel.DataAnnotations;
 
 namespace PartsUnlimited.Models
@@ -18,4 +18,4 @@ namespace PartsUnlimited.Models
 
         public virtual Product Product { get; set; }
     }
-}// Lab1 comment
+}// Lab1 comment (edited)
